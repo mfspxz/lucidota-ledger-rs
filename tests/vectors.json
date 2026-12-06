@@ -1,0 +1,292 @@
+{
+ "value_cases": [
+  {
+   "input": "\"a\\u0001\\u001f\\u007f\\tb\"",
+   "ascii": "\"a\\u0001\\u001f\\u007f\\tb\"",
+   "nonascii": "\"a\\u0001\\u001f\\tb\"",
+   "canonical_sorted": "\"a\\u0001\\u001f\\u007f\\tb\""
+  },
+  {
+   "input": "\"\\ud83d\\ude00 smile\"",
+   "ascii": "\"\\ud83d\\ude00 smile\"",
+   "nonascii": "\"😀 smile\"",
+   "canonical_sorted": "\"\\ud83d\\ude00 smile\""
+  },
+  {
+   "input": "\"üñïçødé — dash\"",
+   "ascii": "\"\\u00fc\\u00f1\\u00ef\\u00e7\\u00f8d\\u00e9 \\u2014 dash\"",
+   "nonascii": "\"üñïçødé — dash\"",
+   "canonical_sorted": "\"\\u00fc\\u00f1\\u00ef\\u00e7\\u00f8d\\u00e9 \\u2014 dash\""
+  },
+  {
+   "input": "\"line\\nbreak\\r\\n tab\\t quote\\\" back\\\\slash\"",
+   "ascii": "\"line\\nbreak\\r\\n tab\\t quote\\\" back\\\\slash\"",
+   "nonascii": "\"line\\nbreak\\r\\n tab\\t quote\\\" back\\\\slash\"",
+   "canonical_sorted": "\"line\\nbreak\\r\\n tab\\t quote\\\" back\\\\slash\""
+  },
+  {
+   "input": "\"\\u2028\\u2029\"",
+   "ascii": "\"\\u2028\\u2029\"",
+   "nonascii": "\"  \"",
+   "canonical_sorted": "\"\\u2028\\u2029\""
+  },
+  {
+   "input": "\"\\u0008\\u000c\\u0000\"",
+   "ascii": "\"\\b\\f\\u0000\"",
+   "nonascii": "\"\\b\\f\\u0000\"",
+   "canonical_sorted": "\"\\b\\f\\u0000\""
+  },
+  {
+   "input": "6.666666666666667",
+   "ascii": "6.666666666666667",
+   "nonascii": "6.666666666666667",
+   "canonical_sorted": "6.666666666666667"
+  },
+  {
+   "input": "1.6216216216216217",
+   "ascii": "1.6216216216216217",
+   "nonascii": "1.6216216216216217",
+   "canonical_sorted": "1.6216216216216217"
+  },
+  {
+   "input": "1e20",
+   "ascii": "1e+20",
+   "nonascii": "1e+20",
+   "canonical_sorted": "1e+20"
+  },
+  {
+   "input": "1e16",
+   "ascii": "1e+16",
+   "nonascii": "1e+16",
+   "canonical_sorted": "1e+16"
+  },
+  {
+   "input": "1234567890123456.0",
+   "ascii": "1234567890123456.0",
+   "nonascii": "1234567890123456.0",
+   "canonical_sorted": "1234567890123456.0"
+  },
+  {
+   "input": "0.0001",
+   "ascii": "0.0001",
+   "nonascii": "0.0001",
+   "canonical_sorted": "0.0001"
+  },
+  {
+   "input": "0.00001",
+   "ascii": "1e-05",
+   "nonascii": "1e-05",
+   "canonical_sorted": "1e-05"
+  },
+  {
+   "input": "1.5e-7",
+   "ascii": "1.5e-07",
+   "nonascii": "1.5e-07",
+   "canonical_sorted": "1.5e-07"
+  },
+  {
+   "input": "-0.0",
+   "ascii": "-0.0",
+   "nonascii": "-0.0",
+   "canonical_sorted": "-0.0"
+  },
+  {
+   "input": "100.0",
+   "ascii": "100.0",
+   "nonascii": "100.0",
+   "canonical_sorted": "100.0"
+  },
+  {
+   "input": "2.0",
+   "ascii": "2.0",
+   "nonascii": "2.0",
+   "canonical_sorted": "2.0"
+  },
+  {
+   "input": "3.141592653589793",
+   "ascii": "3.141592653589793",
+   "nonascii": "3.141592653589793",
+   "canonical_sorted": "3.141592653589793"
+  },
+  {
+   "input": "0.1",
+   "ascii": "0.1",
+   "nonascii": "0.1",
+   "canonical_sorted": "0.1"
+  },
+  {
+   "input": "123.456",
+   "ascii": "123.456",
+   "nonascii": "123.456",
+   "canonical_sorted": "123.456"
+  },
+  {
+   "input": "5e-324",
+   "ascii": "5e-324",
+   "nonascii": "5e-324",
+   "canonical_sorted": "5e-324"
+  },
+  {
+   "input": "1.7976931348623157e308",
+   "ascii": "1.7976931348623157e+308",
+   "nonascii": "1.7976931348623157e+308",
+   "canonical_sorted": "1.7976931348623157e+308"
+  },
+  {
+   "input": "2.5e-10",
+   "ascii": "2.5e-10",
+   "nonascii": "2.5e-10",
+   "canonical_sorted": "2.5e-10"
+  },
+  {
+   "input": "1795299537746",
+   "ascii": "1795299537746",
+   "nonascii": "1795299537746",
+   "canonical_sorted": "1795299537746"
+  },
+  {
+   "input": "-42",
+   "ascii": "-42",
+   "nonascii": "-42",
+   "canonical_sorted": "-42"
+  },
+  {
+   "input": "0",
+   "ascii": "0",
+   "nonascii": "0",
+   "canonical_sorted": "0"
+  },
+  {
+   "input": "1e2",
+   "ascii": "100.0",
+   "nonascii": "100.0",
+   "canonical_sorted": "100.0"
+  },
+  {
+   "input": "1.50",
+   "ascii": "1.5",
+   "nonascii": "1.5",
+   "canonical_sorted": "1.5"
+  },
+  {
+   "input": "0.5",
+   "ascii": "0.5",
+   "nonascii": "0.5",
+   "canonical_sorted": "0.5"
+  },
+  {
+   "input": "123456789.123456789",
+   "ascii": "123456789.12345679",
+   "nonascii": "123456789.12345679",
+   "canonical_sorted": "123456789.12345679"
+  },
+  {
+   "input": "{\"b\":2,\"a\":[1,2.5,\"x\"]}",
+   "ascii": "{\"b\": 2, \"a\": [1, 2.5, \"x\"]}",
+   "nonascii": "{\"b\": 2, \"a\": [1, 2.5, \"x\"]}",
+   "canonical_sorted": "{\"a\":[1,2.5,\"x\"],\"b\":2}"
+  },
+  {
+   "input": "{\"é\":1,\"e\":2,\"Z\":3,\"a\":4}",
+   "ascii": "{\"\\u00e9\": 1, \"e\": 2, \"Z\": 3, \"a\": 4}",
+   "nonascii": "{\"é\": 1, \"e\": 2, \"Z\": 3, \"a\": 4}",
+   "canonical_sorted": "{\"Z\":3,\"a\":4,\"e\":2,\"\\u00e9\":1}"
+  },
+  {
+   "input": "{}",
+   "ascii": "{}",
+   "nonascii": "{}",
+   "canonical_sorted": "{}"
+  },
+  {
+   "input": "[]",
+   "ascii": "[]",
+   "nonascii": "[]",
+   "canonical_sorted": "[]"
+  },
+  {
+   "input": "[[]]",
+   "ascii": "[[]]",
+   "nonascii": "[[]]",
+   "canonical_sorted": "[[]]"
+  },
+  {
+   "input": "{\"x\":{}}",
+   "ascii": "{\"x\": {}}",
+   "nonascii": "{\"x\": {}}",
+   "canonical_sorted": "{\"x\":{}}"
+  },
+  {
+   "input": "[6.666666666666667,1.6216216216216217,{\"k\":\"ü\"}]",
+   "ascii": "[6.666666666666667, 1.6216216216216217, {\"k\": \"\\u00fc\"}]",
+   "nonascii": "[6.666666666666667, 1.6216216216216217, {\"k\": \"ü\"}]",
+   "canonical_sorted": "[6.666666666666667,1.6216216216216217,{\"k\":\"\\u00fc\"}]"
+  },
+  {
+   "input": "{\"deep\":{\"deeper\":{\"list\":[true,false,null,1e-5]}}}",
+   "ascii": "{\"deep\": {\"deeper\": {\"list\": [true, false, null, 1e-05]}}}",
+   "nonascii": "{\"deep\": {\"deeper\": {\"list\": [true, false, null, 1e-05]}}}",
+   "canonical_sorted": "{\"deep\":{\"deeper\":{\"list\":[true,false,null,1e-05]}}}"
+  },
+  {
+   "input": "\"plain ascii\"",
+   "ascii": "\"plain ascii\"",
+   "nonascii": "\"plain ascii\"",
+   "canonical_sorted": "\"plain ascii\""
+  }
+ ],
+ "entry_cases": [
+  {
+   "entry": {
+    "actor": "lucidota",
+    "type": "action",
+    "summary": "test ünicode",
+    "verdict": 1,
+    "detail": {
+     "b": 2,
+     "a": [
+      1,
+      2.5,
+      "x"
+     ]
+    },
+    "access": "private"
+   },
+   "canon_blob": "{\"access\":\"private\",\"actor\":\"lucidota\",\"detail\":{\"a\":[1,2.5,\"x\"],\"b\":2},\"summary\":\"test \\u00fcnicode\",\"type\":\"action\",\"verdict\":1}",
+   "canon_id": "70ec2e15fdef920c9e668b45cb941f52fa0981c73c8ff0857ce2da07a816fc00"
+  },
+  {
+   "entry": {
+    "actor": "z",
+    "ts": "2026-01-01T00:00:00+00:00",
+    "seq": 99,
+    "id": "deadbeef",
+    "summary": "assigned fields excluded",
+    "detail": {
+     "ts": "nested ts KEPT",
+     "seq": 1
+    }
+   },
+   "canon_blob": "{\"actor\":\"z\",\"detail\":{\"seq\":1,\"ts\":\"nested ts KEPT\"},\"summary\":\"assigned fields excluded\"}",
+   "canon_id": "eeba97d3b44b2df7aebf34c8836f84fcfb5d145ba425fa5d92bb627c4343364e"
+  },
+  {
+   "entry": {
+    "floats": [
+     6.666666666666667,
+     1.6216216216216217,
+     1e+20
+    ],
+    "access": "operator",
+    "actor": "a"
+   },
+   "canon_blob": "{\"access\":\"operator\",\"actor\":\"a\",\"floats\":[6.666666666666667,1.6216216216216217,1e+20]}",
+   "canon_id": "a184c883578990a4759f5d4812f3c6a253e7c0b9506b36ada99379b46c277a04"
+  },
+  {
+   "entry": {},
+   "canon_blob": "{}",
+   "canon_id": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  }
+ ]
+}
